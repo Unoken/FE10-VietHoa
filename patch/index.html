@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patch trên trình duyệt — Fire Emblem: Radiant Dawn Việt hóa</title>
+<meta name="description" content="Patch Fire Emblem: Radiant Dawn (Wii, PAL, ISO hoặc RVZ) sang bản Việt hóa ngay trên trình duyệt. File không rời khỏi máy bạn.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.drop { display: block; border: 2px dashed var(--line); border-radius: 12px; padding: 30px 18px; text-align: center;
+  background: var(--card); cursor: pointer; transition: border-color .15s; }
+.drop:hover, .drop.over { border-color: var(--gold); }
+.drop input { display: none; }
+.drop .big { font-size: 18px; font-weight: 700; color: var(--gold2); }
+.drop .small { color: var(--muted); font-size: 14px; margin-top: 4px; }
+#file-name { margin-top: 10px; font-size: 14px; word-break: break-all; }
+#prog { margin: 18px 0; }
+#prog .bar { height: 14px; }
+#prog-txt { font-size: 14px; color: var(--muted); margin-top: 6px; font-variant-numeric: tabular-nums; }
+.note.good { border-left-color: var(--ok); }
+.note.bad { border-left-color: #e06464; }
+#go { margin-top: 6px; font-size: 16px; cursor: pointer; }
+.back { display: inline-block; margin: 18px 0 0; color: var(--muted); text-decoration: none; font-size: 14px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">Bản Việt hóa v1.0 · Unoken</p>
+    <h1>Patch trên trình duyệt</h1>
+    <p class="sub">Chọn ảnh đĩa gốc (ISO hoặc RVZ), nhận ISO tiếng Việt. File của bạn <strong>không tải lên đâu cả</strong>: mọi thứ chạy ngay trên máy.</p>
+  </div>
+</header>
+<main class="wrap">
+  <a class="back" href="../">← Trang chính</a>
+  <section>
+    <h2>Chọn ảnh đĩa gốc</h2>
+    <label class="drop" id="drop">
+      <input type="file" id="pick" accept=".iso,.rvz">
+      <div class="big">Bấm để chọn, hoặc kéo thả file ISO / RVZ vào đây</div>
+      <div class="small">Fire Emblem: Radiant Dawn bản châu Âu (PAL, RFEP01, Rev 1), dạng ISO (4.699.979.776 byte) hoặc RVZ của Dolphin</div>
+      <div id="file-name"></div>
+    </label>
+    <div id="msg" class="note" hidden></div>
+    <div id="prog" hidden><div class="bar"><i id="prog-bar" style="width:0"></i></div><div id="prog-txt"></div></div>
+    <button id="go" class="btn primary" hidden>Patch và lưu ISO tiếng Việt</button>
+    <p id="mode-note" class="note" hidden>Trình duyệt này không có hộp chọn nơi lưu: ISO mới sẽ được tải xuống như một file thường. Chrome hoặc Edge trên máy tính cho trải nghiệm tốt nhất.</p>
+  </section>
+  <div class="cafe-row"><button type="button" class="cafe-btn" data-open="moi-cafe"><span class="badge" aria-hidden="true"><img class="cup" src="../assets/cafe-cup.svg" width="24" height="24" alt=""></span> Mời Unoken 1 ly cafe</button></div>
+  <section>
+    <h2>Lưu ý</h2>
+    <ul>
+      <li>Cần khoảng <strong>4,7 GB trống</strong> trên máy (ISO Wii đầy đủ). Giữ nguyên trang này cho đến khi patch xong.</li>
+      <li>Thời gian tùy thiết bị: máy tính thường mất <strong>3–5 phút</strong>, file RVZ lâu hơn ISO một chút vì trang phải dựng lại dữ liệu mã hóa của đĩa Wii. Trên điện thoại có thể lâu hơn nhiều.</li>
+      <li>Chỉ cần chọn file game dạng <strong>ISO</strong> hoặc <strong>RVZ</strong> (dạng nén mặc định của Dolphin). File dạng khác: mở Dolphin, chuột phải vào game → <em>Convert File…</em> để đổi sang ISO hoặc RVZ.</li>
+      <li>Trang tự kiểm tra file của bạn có đúng bản game cần dùng không, và kiểm tra lại file sau khi patch.</li>
+      <li>Khi chơi trên Dolphin: vào Config → Wii → System Language, chọn <strong>English</strong> (bản Việt hóa thay vào phần tiếng Anh).</li>
+      <li>Hãy lưu bằng <strong>save trong game</strong>. Save state của Dolphin chỉ nên dùng tạm: nó không dùng chéo được giữa bản gốc và bản Việt hóa, giữa các phiên bản Việt hóa, và có thể hỏng khi cập nhật Dolphin. Save trong game của bản gốc dùng tiếp được với bản Việt hóa.</li>
+      <li>Không patch được trên web? Xem cách khác trong <a href="../#huong-dan">phần hướng dẫn</a>.</li>
+    </ul>
+  </section>
+</main>
+<footer><div class="wrap">Bản Việt hóa Fire Emblem: Radiant Dawn · Unoken · v1.0</div></footer>
+<dialog id="moi-cafe" class="cafe" aria-labelledby="moi-cafe-h">
+  <button type="button" class="close" aria-label="Đóng">×</button>
+  <h2 id="moi-cafe-h">Mời cafe</h2>
+  <p>Bản Việt hóa luôn miễn phí và sẽ luôn miễn phí. Nếu bạn muốn mời mình một ly cafe trong lúc chờ, mình sẵn lòng nhận, feel free nhé.</p>
+  <div class="donate">
+    <img class="qr" src="../assets/donate-qr.png" alt="Mã QR chuyển khoản">
+    <dl>
+      <dt>Ngân hàng</dt><dd>Techcombank</dd>
+      <dt>Số tài khoản</dt><dd><code>19032525499014</code> <button type="button" class="copy" data-copy="19032525499014">Chép</button></dd>
+      <dt>Chủ tài khoản</dt><dd>LUU QUANG DUC</dd>
+      <dt>Nội dung</dt><dd>Moi cafe FE10</dd>
+    </dl>
+  </div>
+</dialog>
+<script>(() => {
+  const dlg = document.getElementById("moi-cafe");
+  document.querySelectorAll("[data-open=moi-cafe]").forEach(b => b.addEventListener("click", () => dlg.showModal()));
+  dlg.querySelector(".close").addEventListener("click", () => dlg.close());
+  dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+  dlg.querySelectorAll("button.copy").forEach(b => b.addEventListener("click", () => {
+    navigator.clipboard.writeText(b.dataset.copy).then(() => { b.textContent = "Đã chép"; setTimeout(() => b.textContent = "Chép", 1500); });
+  }));
+  if (location.hash === "#moi-cafe") dlg.showModal();
+})();</script>
+<script>window.PATCH = {"file": "FE10-VietHoa-Unoken-v1.0.xdelta", "version": "v1.0", "outName": "FE10-VietHoa-Unoken-v1.0.iso", "outSize": 4699979776, "outCrc32": 3390064935, "srcSize": 4699979776, "srcCrc32": 2115167690, "gameId": "RFEP01", "discVersion": 1};</script>
+<script src="patcher.js"></script>
+<script data-goatcounter="https://unoken.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
