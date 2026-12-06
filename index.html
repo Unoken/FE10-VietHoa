@@ -16,7 +16,7 @@
     <p class="kicker">Bản Việt hóa của người hâm mộ · Wii</p>
     <h1>Fire Emblem: Radiant Dawn</h1>
     <p class="sub">Việt hóa bởi <span class="by">Unoken</span></p>
-    <p class="meta">Phiên bản hiện tại: <strong>v1.0</strong> · cập nhật 01/12/2026 · bản PAL châu Âu (RFEP01, Rev 1)</p>
+    <p class="meta">Phiên bản hiện tại: <strong>v1.1</strong> · cập nhật 06/12/2026 · bản PAL châu Âu (RFEP01, Rev 1)</p>
     <div class="btns">
       <a class="btn primary" href="patch/">Patch ngay trên trình duyệt</a>
       <a class="btn" href="https://github.com/Unoken/FE10-VietHoa/releases/latest">Tải bản vá</a>
@@ -53,8 +53,8 @@
   <div class="note"><strong>Cách nhanh nhất:</strong> <a href="patch/">patch ngay trên trình duyệt</a>. Chọn ảnh đĩa gốc dạng <strong>ISO hoặc RVZ</strong> là nhận được ISO tiếng Việt, file không tải lên đâu cả (tốt nhất với Chrome hoặc Edge trên máy tính).</div>
   <p>Gói <a href="https://github.com/Unoken/FE10-VietHoa/releases/latest">tải về</a> có hai cách cài, chọn một. Cả hai đều kèm <code>HUONG_DAN.txt</code> chi tiết.</p>
   <ul>
-    <li><strong>Riivolution</strong> (<code>FE10-VietHoa-Unoken-v1.0-Riivolution.zip</code>): không phải sửa ảnh đĩa, chạy thẳng từ ảnh đĩa gốc (ISO, RVZ, WBFS…). Mỗi lần chơi phải bật bản vá.</li>
-    <li><strong>Bản vá xdelta</strong> (<code>FE10-VietHoa-Unoken-v1.0.zip</code>): vá ảnh đĩa gốc thành một file ISO tiếng Việt, mở như mọi game khác. Cần đúng ISO gốc như bảng dưới. Trang <a href="patch/">patch trên trình duyệt</a> cũng dùng chính bản vá này.</li>
+    <li><strong>Riivolution</strong> (<code>FE10-VietHoa-Unoken-v1.1-Riivolution.zip</code>): không phải sửa ảnh đĩa, chạy thẳng từ ảnh đĩa gốc (ISO, RVZ, WBFS…). Mỗi lần chơi phải bật bản vá.</li>
+    <li><strong>Bản vá xdelta</strong> (<code>FE10-VietHoa-Unoken-v1.1.zip</code>): vá ảnh đĩa gốc thành một file ISO tiếng Việt, mở như mọi game khác. Cần đúng ISO gốc như bảng dưới. Trang <a href="patch/">patch trên trình duyệt</a> cũng dùng chính bản vá này.</li>
   </ul>
   <div class="note">Cả hai cách đã chơi thử ổn trên <strong>Dolphin máy tính và Dolphin Android</strong>. <strong>Wii thật chưa được thử</strong> (người làm không có máy); nếu bạn chơi trên Wii thật, hãy báo lại chạy được hay không.</div>
   <h3>Trước khi cài</h3>
@@ -65,8 +65,8 @@
   <h3>Cách A: Riivolution</h3>
   <ol class="steps">
     <li>Giải nén gói Riivolution, được hai thư mục <code>riivolution/</code> và <code>FE10VN/</code>.</li>
-    <li><strong>Dolphin</strong> (máy tính, Android): <em>File</em> → <em>Open User Folder</em>, chép hai thư mục vào <code>Load/Riivolution/</code>. Chuột phải vào game → <em>Start with Riivolution Patches…</em>, mục <em>Ban Viet hoa v1.0</em> chọn <em>Bat</em> → <em>Start</em>.</li>
-    <li><strong>Wii thật</strong> (chưa thử): chép hai thư mục vào gốc thẻ SD, mở Riivolution từ Homebrew Channel, mục <em>Ban Viet hoa v1.0</em> chọn <em>Bat</em> → <em>Launch</em>.</li>
+    <li><strong>Dolphin</strong> (máy tính, Android): <em>File</em> → <em>Open User Folder</em>, chép hai thư mục vào <code>Load/Riivolution/</code>. Chuột phải vào game → <em>Start with Riivolution Patches…</em>, mục <em>Ban Viet hoa v1.1</em> chọn <em>Bat</em> → <em>Start</em>.</li>
+    <li><strong>Wii thật</strong> (chưa thử): chép hai thư mục vào gốc thẻ SD, mở Riivolution từ Homebrew Channel, mục <em>Ban Viet hoa v1.1</em> chọn <em>Bat</em> → <em>Launch</em>.</li>
   </ol>
   <p>Riivolution không đổi được banner đĩa (hình và tên game ở danh sách game), trong game vẫn là tiếng Việt đầy đủ.</p>
   <h3>Cách B: bản vá xdelta</h3>
@@ -95,7 +95,7 @@
   </details>
   <details><summary>macOS / Linux</summary>
     <p>Dùng <strong>Delta Patcher</strong> (có giao diện), hoặc dòng lệnh <code>xdelta3</code> (macOS: <code>brew install xdelta</code>; Linux: <code>sudo apt install xdelta3</code>):</p>
-    <pre>xdelta3 -d -s "ISO gốc.iso" FE10-VietHoa-Unoken-v1.0.xdelta FE10-VietHoa-Unoken-v1.0.iso</pre>
+    <pre>xdelta3 -d -s "ISO gốc.iso" FE10-VietHoa-Unoken-v1.1.xdelta FE10-VietHoa-Unoken-v1.1.iso</pre>
   </details>
   <details><summary>Android</summary>
     <p>Dùng <strong>UniPatcher</strong>: chọn file patch <code>.xdelta</code> và file ISO gốc, rồi bấm patch. Sau đó mở bằng Dolphin cho Android. Hoặc dùng cách Riivolution, không phải vá ISO.</p>
@@ -134,7 +134,7 @@
     <li><span class="id">Hỗ trợ</span><span><strong>Hội thoại hỗ trợ</strong> <span class="desc">· câu hỗ trợ giữa các nhân vật · 88.485 từ</span></span><span class="tag done">Đã dịch xong</span></li>
     <li><span class="id">Menu</span><span><strong>Giao diện</strong> <span class="desc">· menu, vật phẩm, kỹ năng, tên nhân vật và lớp · 19.114 từ</span></span><span class="tag done">Đã dịch xong</span></li>
     <li><span class="id">Khác</span><span><strong>Hướng dẫn, từ điển, hậu truyện</strong> <span class="desc">· hướng dẫn chơi, từ điển, hậu truyện, danh sách nhân sự · 24.553 từ</span></span><span class="tag done">Đã dịch xong</span></li>
-    <li><span class="id">v1.0</span><span><strong>Phát hành bản vá</strong> <span class="desc">· bản hoàn chỉnh; lỗi người chơi báo sẽ sửa ở các bản 1.1, 1.2…</span></span><span class="tag done">Đã phát hành</span></li>
+    <li><span class="id">v1.1</span><span><strong>Phát hành bản vá</strong> <span class="desc">· bản mới nhất, sửa lỗi từ v1.0; lỗi người chơi báo tiếp tục sửa ở các bản sau</span></span><span class="tag done">Đã phát hành</span></li>
   </ul>
 </section>
 
@@ -166,6 +166,18 @@
 
 <section id="nhat-ky" class="changelog">
   <h2>Nhật ký</h2>
+  <h3>v1.1 — Sửa lỗi (06/12/2026)</h3>
+  <h4>Sửa lỗi</h4>
+  <ul>
+    <li>Màn hình thua trận ở chế độ màn ảnh rộng 16:9 vẫn hiện &quot;Game Over&quot; tiếng Anh: nay là &quot;Thất bại&quot; như ở màn hình 4:3. Đã soát lại toàn bộ ảnh trong đĩa game, không còn ảnh chữ nào sót.</li>
+    <li>Lời nói bằng chữ cổ của Leanne, Volug và câu niệm phép của Micaiah ở Phần 3: vài chữ đầu dòng bị hiện thành chữ thường giữa câu chữ cổ.</li>
+    <li>Cảnh Micaiah nhận lệnh của vua Pelleas trước trận cuối Phần 3: lời thoại dài đè lên chân dung nhân vật.</li>
+    <li>Sửa cách xưng hô của Nealuchi ở đầu Phần 4.</li>
+  </ul>
+  <h4>Ghi chú</h4>
+  <ul>
+    <li>Bản vá v1.1 áp lên <strong>ISO gốc</strong> chưa vá, không áp lên ISO đã vá bằng v1.0. Save đang chơi dùng tiếp được.</li>
+  </ul>
   <h3>v1.0 — Bản hoàn chỉnh (01/12/2026)</h3>
   <h4>Phát hành</h4>
   <ul>
@@ -313,7 +325,7 @@
 </main>
 
 <footer><div class="wrap">
-  Bản Việt hóa Fire Emblem: Radiant Dawn · Unoken · v1.0 · <a href="https://github.com/Unoken/FE10-VietHoa">Mã nguồn trang và bản phát hành</a> · <a href="https://unoken.github.io/FE9-VietHoa/">Bản Việt hóa FE9</a>
+  Bản Việt hóa Fire Emblem: Radiant Dawn · Unoken · v1.1 · <a href="https://github.com/Unoken/FE10-VietHoa">Mã nguồn trang và bản phát hành</a> · <a href="https://unoken.github.io/FE9-VietHoa/">Bản Việt hóa FE9</a>
 </div></footer>
 <dialog id="moi-cafe" class="cafe" aria-labelledby="moi-cafe-h">
   <button type="button" class="close" aria-label="Đóng">×</button>
